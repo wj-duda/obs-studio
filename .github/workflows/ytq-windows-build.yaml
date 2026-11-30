@@ -38,7 +38,7 @@ jobs:
           }
 
           $BrowserCommit = git -C plugins/obs-browser rev-parse HEAD
-          if ($BrowserCommit -ne 'd65ac43caad743b18d1467a81424c5a68c6288b8') {
+          if ($BrowserCommit -ne '0932bc0309c1f62bf6535651961179340fce591a') {
             throw "Unexpected obs-browser commit: $BrowserCommit"
           }
 
